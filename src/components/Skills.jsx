@@ -4,6 +4,7 @@ import React from "react";
 import {
     FaNodeJs,
     FaReact,
+    FaReactNative,
     FaGithub,
     FaJs,
     FaCss3Alt,
