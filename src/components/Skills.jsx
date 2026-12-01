@@ -25,6 +25,7 @@ const Skills = () => {
 
     const myskills = [
         { icon: <FaReact />, name: "React.js" },
+        { icon: <FaReact-native />, name: "React-Native" },
         { icon: <FaNodeJs />, name: "Node.js" },
         { icon: <SiMongodb />, name: "MongoDB" },
         { icon: <SiMysql />, name: "Mysql" },
