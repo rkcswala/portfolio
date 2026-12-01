@@ -4,7 +4,6 @@ import React from "react";
 import {
     FaNodeJs,
     FaReact,
-    FaReactNative,
     FaGithub,
     FaJs,
     FaCss3Alt,
@@ -19,14 +18,15 @@ import {
 import {
     SiMongodb,
     SiTailwindcss,
-    SiMysql
+    SiMysql,
+    SiReact,
 } from "react-icons/si";
 
 const Skills = () => {
 
     const myskills = [
         { icon: <FaReact />, name: "React.js" },
-        { icon: <FaReact-native />, name: "React-Native" },
+        { icon: <SiReact />, name: "React-Native" },
         { icon: <FaNodeJs />, name: "Node.js" },
         { icon: <SiMongodb />, name: "MongoDB" },
         { icon: <SiMysql />, name: "Mysql" },
